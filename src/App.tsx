@@ -15,9 +15,9 @@ function App() {
         {/* Bottom border */}
         <div className="absolute bottom-4 left-4 right-4 h-1 bg-gradient-to-r from-transparent via-white/20 to-transparent"></div>
         {/* Left border */}
-        <div className="absolute top-4 bottom-4 left-4 w-1 bg-gradient-to-b from-transparent via-white/20 to-transparent"></div>
+        <div className="hidden md:block absolute top-4 bottom-4 left-4 w-1 bg-gradient-to-b from-transparent via-white/20 to-transparent"></div>
         {/* Right border */}
-        <div className="absolute top-4 bottom-4 right-4 w-1 bg-gradient-to-b from-transparent via-white/20 to-transparent"></div>
+        <div className=" hidden md:block absolute top-4 bottom-4 right-4 w-1 bg-gradient-to-b from-transparent via-white/20 to-transparent"></div>
         
         {/* Corner decorations */}
         <div className="absolute top-2 left-2 w-6 h-6 border-l-2 border-t-2 border-white/30"></div>
@@ -80,7 +80,7 @@ function App() {
                       />
                     </div>
                     {/* Orange accent background */}
-                    <div className="absolute -inset-20 bg-orange-500 rounded-r-full  -z-10 opacity-20"></div>
+                    <div className="absolute -inset-4 -md:inset-20 bg-orange-500 rounded-r-full  -z-10 opacity-20"></div>
                   </div>
                 </div>
 
