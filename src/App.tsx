@@ -76,6 +76,7 @@ function App() {
                         onError={(e) => {
                           e.currentTarget.src = 'https://images.unsplash.com/photo-1513104890138-7c749659a591?w=600&h=600&fit=crop';
                         }}
+                        loading='lazy'
                       />
                     </div>
                     {/* Orange accent background */}
